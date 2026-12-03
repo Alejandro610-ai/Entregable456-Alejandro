@@ -14,7 +14,7 @@
     <main class="container">
         <section class="panel">
 
-      <h2>Crea tu Menú</h2>
+      <h2>Carta</h2>
 
       <div class="category">
         <h3>1. Selecciona el Primer Plato</h3>
@@ -22,53 +22,19 @@
         <div class="options">
 
           <button type="button" class="option first" id="first">
-            <img src="img/comida1.png" alt="Comida1">
-            <span>Comida1</span>
+            <span>Comida - 1</span>
           </button>
 
           <button type="button" class="option second" id="second">
-            <img src="img/comida2.png" alt="Comida2">
-            <span>Comida2</span>
+            <span>Comida - 2</span>
           </button>
 
           <button type="button" class="option third" id="third">
-            <img src="img/comida3.png" alt="Comida3">
-            <span>Comida3</span>
+            <span>Comida - 3</span>
           </button>
 
           <button type="button" class="option fourth" id="fourth">
-            <img src="img/comida4.png" alt="Comida4">
-            <span>Comida4</span>
-          </button>
-
-          <button type="button" class="option fifth" id="fifth">
-            <img src="img/comida5.png" alt="Comida5">
-            <span>Comida5</span>
-          </button>
-
-          <button type="button" class="option six" id="six">
-            <img src="img/comida6.png" alt="Comida6">
-            <span>Comida6</span>
-          </button>
-
-          <button type="button" class="option seven" id="seven">
-            <img src="img/comida7.png" alt="Comida7">
-            <span>Comida7</span>
-          </button>
-
-          <button type="button" class="option eight" id="eight">
-            <img src="img/comida8.png" alt="Comida8">
-            <span>Comida8</span>
-          </button>
-
-          <button type="button" class="option nine" id="nine">
-            <img src="img/comida9.png" alt="Comida9">
-            <span>Comida9</span>
-          </button>
-
-          <button type="button" class="option ten" id="ten">
-            <img src="img/comida10.png" alt="Comida10">
-            <span>Comida10</span>
+            <span>Comida - 4</span>
           </button>
 
         </div>
@@ -80,30 +46,12 @@
         <div class="options">
 
           <button type="button" class="option b1" id="b1">
-            <img src="img/bebida1.png" alt="Bebida1">
-            <span>Bebida1</span>
+            <span>Bebida - 1</span>
           </button>
 
           <button type="button" class="option b2" id="b2">
-            <img src="img/bebida2.png" alt="Bebida2">
-            <span>Bebida2</span>
+            <span>Bebida - 2</span>
           </button>
-
-          <button type="button" class="option b3" id="b3">
-            <img src="img/bebida3.png" alt="Bebida3">
-            <span>Bebida3</span>
-          </button>
-
-          <button type="button" class="option b4" id="b4">
-            <img src="img/bebida4.png" alt="Bebida4">
-            <span>Bebida4</span>
-          </button>
-
-          <button type="button" class="option b5" id="b5">
-            <img src="img/bebida5.png" alt="Bebida5">
-            <span>Bebida5</span>
-          </button>
-
 
         </div>
       </div>
@@ -114,59 +62,54 @@
         <div class="options">
 
           <button type="button" class="option p1" id="p1">
-            <img src="img/postre1.png" alt="Postre1">
-            <span>Postre1</span>
+            <span>Postre - 1</span>
           </button>
 
           <button type="button" class="option p2" id="p2">
-            <img src="img/postre2.png" alt="Postre2">
-            <span>Postre2</span>
+            <span>Postre - 2</span>
           </button>
 
           <button type="button" class="option p3" id="p3">
-            <img src="img/postre3.png" alt="Postre3">
-            <span>Postre3</span>
+            <span>Postre - 3</span>
           </button>
 
-          <button type="button" class="option p1" id="p1">
-            <img src="img/postre1.png" alt="Postre1">
-            <span>Postre1</span>
-          </button>
-
-          <button type="button" class="option p1" id="p1">
-            <img src="img/postre1.png" alt="Postre1">
-            <span>Postre1</span>
-          </button>
-
-          <button type="button" class="option p1" id="p1">
-            <img src="img/postre1.png" alt="Postre1">
-            <span>Postre1</span>
-          </button>
-
-          <button type="button" class="option p1" id="p1">
-            <img src="img/postre1.png" alt="Postre1">
-            <span>Postre1</span>
-          </button>
-
-          <button type="button" class="option p1" id="p1">
-            <img src="img/postre1.png" alt="Postre1">
-            <span>Postre1</span>
-          </button>
-
-          <button type="button" class="option p1" id="p1">
-            <img src="img/postre1.png" alt="Postre1">
-            <span>Postre1</span>
-          </button>
-
-          <button type="button" class="option p10" id="p10">
-            <img src="img/postre10.png" alt="Postre10">
-            <span>Postre10</span>
+          <button type="button" class="option p4" id="p4">
+            <span>Postre - 4</span>
           </button>
 
         </div>
       </div>
 
     </section>
+
+    <aside class="panel menu">
+
+      <h2>Mi menú</h2>
+
+      <div class="menu-item">
+        <h3>Primero</h3>
+        <p id="result-menu">Sin completar</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Bebida</h3>
+        <img id="result-drink-image" hidden alt="">
+        <p id="result-drink">Sin seleccionar</p>
+      </div>
+
+      <div class="menu-item">
+        <h3>Postre</h3>
+        <img id="result-dessert-image" hidden alt="">
+        <p id="result-dessert">Sin seleccionar</p>
+      </div>
+
+      <button type="button" id="create-button" class="main-button">
+        Guardar menú
+      </button>
+
+      <p id="message" role="status"></p>
+
+    </aside>
     </main>
 </body>
 </html>
