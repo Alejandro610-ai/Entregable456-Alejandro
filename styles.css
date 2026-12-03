@@ -15,15 +15,16 @@ body {
 h1, h2, h3 {
   font-family: Georgia, serif;
   font-weight: normal;
-  letter-spacing: 1.5px;
+  letter-spacing: 0px;
 }
 
 header{
     background-color: rgb(133, 0, 0);
-    border-radius: 10px;
-    color: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 5px 20px #00000012;
+    color: beige;
     text-align: center;
-    padding: 5px 5px 10px;
     border: 5px solid rgba(0, 0, 0, 0);
     margin: 5px 200px;
 }
@@ -31,12 +32,13 @@ header{
 header h1 {
   font-size: 76px;
   margin: 0;
-  letter-spacing: 4px;
+  letter-spacing: 0px;
   line-height: 1.2;
+  font-weight: bold;
 }
 
 header p {
-  color: #f0e5d0;
+  color: beige;
   margin: 8px 0 0;
   font-size: 20px;
 }
@@ -61,8 +63,8 @@ header p {
 }
 
 .panel {
-  background: #fffaf0;
-  border: 1px solid #d8c9a5;
+  background: #fff0f0;
+  border: 1px solid #d8a5a5;
   border-radius: 12px;
   padding: 30px;
   box-shadow: 0 5px 20px #00000012;
@@ -71,6 +73,7 @@ header p {
 .panel h2 {
   margin-top: 0;
   color: rgb(133, 0, 0);
+  font-weight: bold;
   font-size: 42px;
   line-height: 1.3;
 }
@@ -82,7 +85,7 @@ header p {
 .category h3 {
   font-size: 32px;
   margin-bottom: 20px;
-  color: #483b2a;
+  color: #482a2a;
   line-height: 1.3;
 }
 
@@ -96,7 +99,7 @@ header p {
 
 .option {
   background: #ffffff;
-  border: 2px solid #ddd1b9;
+  border: 2px solid #ddb9b9;
   border-radius: 10px;
   padding: 15px 10px;
   cursor: pointer;
@@ -107,12 +110,12 @@ header p {
 }
 
 .option:hover {
-  border-color: #c49a49;
+  border-color: #c44949;
   transform: translateY(-3px);
 }
 
 .option:focus-visible {
-  outline: 3px solid #b88628;
+  outline: 3px solid #b82828;
   outline-offset: 3px;
 }
 
@@ -130,9 +133,9 @@ header p {
 }
 
 .option.selected {
-  border-color: #b88628;
-  background: #fff2c8;
-  box-shadow: 0 0 0 2px #e9cf85;
+  border-color: #b82828;
+  background: #ffc8c8;
+  box-shadow: 0 0 0 2px #e98585;
 }
 
 .menu {
@@ -142,8 +145,8 @@ header p {
 }
 
 .menu-item {
-  background: #f8f0df;
-  border: 1px solid #e1d3b5;
+  background: #f8dfdf;
+  border: 1px solid #e1b5b5;
   border-radius: 8px;
   padding: 15px;
   margin-top: 18px;
@@ -151,7 +154,7 @@ header p {
 
 .menu-item h3 {
   font-size: 28px;
-  color: #82662f;
+  color: #822f2f;
   margin: 0 0 10px;
   line-height: 1.3;
 }
@@ -175,7 +178,7 @@ header p {
 
 .main-button {
   background: rgb(133, 0, 0);;
-  color: #ffffff;
+  color: #f0d0d0;
   border: none;
   padding: 18px;
   border-radius: 8px;
