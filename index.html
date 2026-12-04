@@ -3,66 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menú | Ristorante</title>
+    <title>Menu | Ristorante Manolo</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
-        <h1>Menú del Restaurante Manolo</h1>
-        <p>Elija un Primer plato, un Postre y una bebida.</p>
+        <h1>Menu di Ristorante Manolo</h1>
+        <p>Scegli un primo piatto, una bevanda e un dessert.</p>
     </header>
     <main class="container">
         <section class="panel">
 
-      <h2>Carta</h2>
+      <h2>Lettera</h2>
 
       <div class="category">
-        <h3>1. Selecciona el Primer Plato</h3>
+        <h3>1. Seleziona il primo piatto</h3>
 
         <div class="options" id="principal"></div>
       </div>
 
       <div class="category">
-        <h3>2. Selecciona tu Bebida</h3>
+        <h3>2. Seleziona la tua bevanda</h3>
 
         <div class="options" id="bebida"></div>
       </div>
 
       <div class="category">
-        <h3>3. Selecciona tu Postre</h3>
+        <h3>3. Seleziona il tuo dessert</h3>
 
         <div class="options" id="postre"></div>
       </div>
 
       <button type="button" id="other-options" class="main-button">
-        Otras opciones
+        Altre opzioni
       </button>
 
     </section>
 
     <aside class="panel menu">
 
-      <h2>Mi menú</h2>
-        <p class="total">Total de Platos: <span id="item-count">0 / 3</span></p>
+      <h2>Il mio menu</h2>
+        <p class="total">Totale piatti: <span id="item-count">0 / 3</span></p>
       <div class="menu-item">
-        <h3>Primero</h3>
-        <p id="result-menu">Sin completar</p>
+        <h3>Primo</h3>
+        <p id="result-menu">Non completato</p>
       </div>
 
       <div class="menu-item">
-        <h3>Bebida</h3>
+        <h3>Bevanda</h3>
         <img id="result-drink-image" hidden alt="">
-        <p id="result-drink">Sin seleccionar</p>
+        <p id="result-drink">Non completato</p>
       </div>
 
       <div class="menu-item">
-        <h3>Postre</h3>
+        <h3>Dessert</h3>
         <img id="result-dessert-image" hidden alt="">
-        <p id="result-dessert">Sin seleccionar</p>
+        <p id="result-dessert">Non completato</p>
       </div>
 
       <button type="button" id="save-menu" class="main-button">
-        Guardar menú
+        Salva menu
       </button>
 
       <p id="message" role="status"></p>
