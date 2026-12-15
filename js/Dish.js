@@ -1,6 +1,4 @@
 
-
-
 export class Dish {
 
   constructor(category, number, name, image) {

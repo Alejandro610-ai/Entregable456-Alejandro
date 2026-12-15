@@ -16,6 +16,42 @@ export class Menu {
             postre: null
         };
 
+        this.dishNames = {
+    principal: {
+        1: "Insalata",
+        2: "Spaghetti",
+        3: "Gnocchi",
+        4: "Zuppa",
+        5: "Riso con pollo",
+        6: "Pizza",
+        7: "Hamburguer",
+        8: "Panino",
+        9: "Gambero",
+        10: "Hot dog"
+    },
+
+    bebida: {
+        1: "Succo",
+        2: "Acqua",
+        3: "Vino",
+        4: "Birra",
+        5: "Mate"
+    },
+
+    postre: {
+        1: "Torta",
+        2: "Cioccolato",
+        3: "Gelato",
+        4: "Ciambelle",
+        5: "Maddalena",
+        6: "Gelato con palline",
+        7: "Chupa-Chups",
+        8: "Flan",
+        9: "Lecca-lecca",
+        10: "Biscotto"
+    }
+};
+
 
         this.categories = {
             principal: {
@@ -73,7 +109,7 @@ export class Menu {
                 return new Dish(
                     category,
                     number,
-                    info.name + " - " + number,
+                    this.dishNames[category][number],
                     `img/${prefix}${number}.png`
                 );
             });

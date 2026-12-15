@@ -1,4 +1,4 @@
-import { Dish } from "./Menu.js";
+import { Menu } from "./Menu.js";
 
 const menu = new Menu();
 
@@ -85,10 +85,14 @@ function updatePanel() {
         }
     }
 
-    const total = Object.values(menu.chosenDishes)
-        .filter(dish => dish !== null).length;
+    let total = 0;
 
-    counter.textContent = `${total} / 3`;
+    for(const category in menu.chosenDishes) {
+        if ( menu.chosenDishes[category] !== null) {
+            total++;
+        }
+    }
+    counter.innerHTML = total + "/ 3";
 }
 
 document.getElementById("other-options")
