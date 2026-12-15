@@ -55,12 +55,9 @@ export class Dish {
     this.selected = selected;
 
     if (this.element) {
-      this.element.classList.add(
-        "selected",
-        selected
-      );
+        this.element.classList.toggle("selected", selected);
     }
-  }
+}
 
   toJSON() {
     return {

@@ -145,6 +145,14 @@ header p {
   object-fit: contain;
 }
 
+.selected-image {
+    width: 120px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 8px 0;
+}
+
 .option span {
   display: block;
   font-size: 17px;
